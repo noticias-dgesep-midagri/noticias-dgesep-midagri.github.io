@@ -19,7 +19,7 @@ ICONS={
 'cultivos':'<path d="M12 21V10M12 15C5 15 3 10 3 5c6 0 9 3 9 8M12 11c0-5 4-8 9-8 0 6-3 10-9 10"/>',
 'midagri':'<path d="M3 9l9-6 9 6M4 10h16M5 20h14M7 11v6m5-6v6m5-6v6M3 21h18"/>',
 'fen':'<path d="M6 15a4 4 0 010-8 6 6 0 0111-1 4 4 0 011 8M7 18l-1 3m7-3l-1 3m7-3l-1 3"/>'}
-LANDSCAPE='<figure class="foto-agricultores"><img src="agricultores_hd.png" alt="Imagen ilustrativa de dos agricultores trabajando entre surcos de maíz" width="1536" height="1024" fetchpriority="high"><figcaption>Imagen ilustrativa generada con IA</figcaption></figure>'
+LANDSCAPE='<figure class="foto-agricultores"><img src="agricultores_hd.png" alt="Imagen ilustrativa de dos agricultores trabajando entre surcos de maíz" width="1536" height="1024" fetchpriority="high"></figure>'
 
 def shell(title, body):
     asset='assets/' if (ROOT/'assets').exists() else ''
