@@ -4,3 +4,5 @@ h1{font-weight:750}button,input,select,textarea{font-family:inherit}
 
 /* Acceso directo a las secciones en celulares */
 @media(max-width:760px){.portada{display:none}.secciones-titulo{margin-top:0}}
+
+.seccion .cobertura{margin-bottom:22px}.inicio-flotante{position:fixed;right:20px;bottom:max(20px,env(safe-area-inset-bottom));z-index:1000;background:#173f35;color:#fff;border:2px solid #fff;box-shadow:0 4px 18px #173f3540;border-radius:28px;min-height:48px}.inicio-flotante~.intro{margin-top:0}body:has(.inicio-flotante){padding-bottom:84px}@media print{.inicio-flotante{display:none}}
